@@ -29,17 +29,17 @@ device_types = {
     3: {"endpoint": "bbs", "interval_endpoint": "bbs", "has_backup": True},
     4: {
         "endpoint": "rht_outlets",
-        "interval_endpoint": "rht_outlet",
+        "interval_endpoint": "pump_outlet",
         "has_backup": False,
     },
     5: {
         "endpoint": "rht_outlets",
-        "interval_endpoint": "rht_outlet",
+        "interval_endpoint": "pump_outlet",
         "has_backup": False,
     },
     6: {
         "endpoint": "rht_outlets",
-        "interval_endpoint": "rht_outlet",
+        "interval_endpoint": "pump_outlet",
         "has_backup": False,
     },
 }
